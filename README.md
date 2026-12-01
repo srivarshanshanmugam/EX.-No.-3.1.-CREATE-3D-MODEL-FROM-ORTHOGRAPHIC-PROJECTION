@@ -1,4 +1,4 @@
-<img width="984" height="678" alt="Screenshot 2026-12-01 at 12 51 22 PM" src="https://github.com/user-attachments/assets/1ed55641-1b34-44d1-ad3a-338aba157495" />
+
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
 ## DATE:01/12/2026
 
